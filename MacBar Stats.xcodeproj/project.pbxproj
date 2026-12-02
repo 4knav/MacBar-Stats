@@ -1,0 +1,122 @@
+// !$*UTF8*$!
+{
+    archiveVersion = 1;
+    classes = {};
+    objectVersion = 56;
+    objects = {
+		BA0700000000000000000064 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppController.swift"; sourceTree = "<group>"; };
+		BA0700000000000000000065 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Model.swift"; sourceTree = "<group>"; };
+		BA0700000000000000000066 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Monitor.swift"; sourceTree = "<group>"; };
+		BA0700000000000000000067 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SystemSampler.swift"; sourceTree = "<group>"; };
+		BA0700000000000000000068 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "PanelView.swift"; sourceTree = "<group>"; };
+		BA0700000000000000000069 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		BA070000000000000000006A = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = "NativeMetrics.c"; sourceTree = "<group>"; };
+		BA070000000000000000006B = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "NativeMetrics.h"; sourceTree = "<group>"; };
+		BA070000000000000000006C = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		BA070000000000000000006D = {isa = PBXFileReference; lastKnownFileType = image.icns; path = "AppIcon.icns"; sourceTree = "<group>"; };
+		BA07000000000000000000C8 = {isa = PBXBuildFile; fileRef = BA0700000000000000000064; };
+		BA07000000000000000000C9 = {isa = PBXBuildFile; fileRef = BA0700000000000000000065; };
+		BA07000000000000000000CA = {isa = PBXBuildFile; fileRef = BA0700000000000000000066; };
+		BA07000000000000000000CB = {isa = PBXBuildFile; fileRef = BA0700000000000000000067; };
+		BA07000000000000000000CC = {isa = PBXBuildFile; fileRef = BA0700000000000000000068; };
+		BA07000000000000000000CD = {isa = PBXBuildFile; fileRef = BA0700000000000000000069; };
+		BA07000000000000000000CE = {isa = PBXBuildFile; fileRef = BA070000000000000000006A; };
+		BA07000000000000000000D1 = {isa = PBXBuildFile; fileRef = BA070000000000000000006D; };
+        BA0700000000000000000004 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = "MacBar Stats.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+        BA0700000000000000000005 = {isa = PBXGroup; children = (BA0700000000000000000006, BA0700000000000000000007); sourceTree = "<group>"; };
+        BA0700000000000000000006 = {isa = PBXGroup; children = (BA0700000000000000000064, BA0700000000000000000065, BA0700000000000000000066, BA0700000000000000000067, BA0700000000000000000068, BA0700000000000000000069, BA070000000000000000006A, BA070000000000000000006B, BA070000000000000000006C, BA070000000000000000006D); path = MacBarStats; sourceTree = "<group>"; };
+        BA0700000000000000000007 = {isa = PBXGroup; children = (BA0700000000000000000004); name = Products; sourceTree = "<group>"; };
+        BA0700000000000000000008 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (BA07000000000000000000C8, BA07000000000000000000C9, BA07000000000000000000CA, BA07000000000000000000CB, BA07000000000000000000CC, BA07000000000000000000CD, BA07000000000000000000CE); runOnlyForDeploymentPostprocessing = 0; };
+        BA0700000000000000000009 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+        BA070000000000000000000A = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (BA07000000000000000000D1); runOnlyForDeploymentPostprocessing = 0; };
+        BA070000000000000000000B = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = BA0700000000000000000015;
+            buildPhases = (BA0700000000000000000008, BA0700000000000000000009, BA070000000000000000000A);
+            buildRules = ();
+            dependencies = ();
+            name = "MacBar Stats";
+            productName = "MacBar Stats";
+            productReference = BA0700000000000000000004;
+            productType = "com.apple.product-type.application";
+        };
+        BA0700000000000000000001 = {
+            isa = PBXProject;
+            attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 2660; };
+            buildConfigurationList = BA0700000000000000000014;
+            compatibilityVersion = "Xcode 14.0";
+            developmentRegion = en;
+            hasScannedForEncodings = 0;
+            knownRegions = (en, Base);
+            mainGroup = BA0700000000000000000005;
+            productRefGroup = BA0700000000000000000007;
+            projectDirPath = "";
+            projectRoot = "";
+            targets = (BA070000000000000000000B);
+        };
+        BA0700000000000000000014 = {isa = XCConfigurationList; buildConfigurations = (BA070000000000000000001E, BA070000000000000000001F); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+        BA0700000000000000000015 = {isa = XCConfigurationList; buildConfigurations = (BA0700000000000000000028, BA0700000000000000000029); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+
+        BA070000000000000000001E = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                MACOSX_DEPLOYMENT_TARGET = 14.0;
+                SDKROOT = macosx;
+                SWIFT_VERSION = 5.0;
+                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; ENABLE_TESTABILITY = YES;
+            };
+            name = Debug;
+        };
+        BA0700000000000000000028 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGNING_ALLOWED = YES;
+                CODE_SIGN_STYLE = Manual;
+                CODE_SIGN_IDENTITY = "-";
+                COMBINE_HIDPI_IMAGES = YES;
+                ENABLE_APP_SANDBOX = NO;
+                ENABLE_HARDENED_RUNTIME = YES;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = MacBarStats/Info.plist;
+                PRODUCT_BUNDLE_IDENTIFIER = com.macbarstats.MacBarStats;
+                PRODUCT_NAME = "MacBar Stats";
+                SWIFT_OBJC_BRIDGING_HEADER = MacBarStats/NativeMetrics.h;
+            };
+            name = Debug;
+        };
+        BA070000000000000000001F = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CLANG_ENABLE_MODULES = YES;
+                GCC_C_LANGUAGE_STANDARD = gnu17;
+                MACOSX_DEPLOYMENT_TARGET = 14.0;
+                SDKROOT = macosx;
+                SWIFT_VERSION = 5.0;
+                SWIFT_OPTIMIZATION_LEVEL = "-O";
+                
+            };
+            name = Release;
+        };
+        BA0700000000000000000029 = {
+            isa = XCBuildConfiguration;
+            buildSettings = {
+                CODE_SIGNING_ALLOWED = YES;
+                CODE_SIGN_STYLE = Manual;
+                CODE_SIGN_IDENTITY = "-";
+                COMBINE_HIDPI_IMAGES = YES;
+                ENABLE_APP_SANDBOX = NO;
+                ENABLE_HARDENED_RUNTIME = YES;
+                GENERATE_INFOPLIST_FILE = NO;
+                INFOPLIST_FILE = MacBarStats/Info.plist;
+                PRODUCT_BUNDLE_IDENTIFIER = com.macbarstats.MacBarStats;
+                PRODUCT_NAME = "MacBar Stats";
+                SWIFT_OBJC_BRIDGING_HEADER = MacBarStats/NativeMetrics.h;
+            };
+            name = Release;
+        };
+    };
+    rootObject = BA0700000000000000000001;
+}
